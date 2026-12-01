@@ -1,0 +1,47 @@
+@charset 'UTF-8';
+
+/* Telefone */
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+html{
+    height: 100vh;
+}
+
+body{
+background: url(../imagens/back-phone.jpg) center no-repeat;
+background-size: 100% 100%;
+background-position: center;
+    max-width: 768px;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+h1{
+    transform: translate(0px, 10px);
+    margin: auto;
+text-align: center;
+    width: 350px;
+    height: 260px;
+    background-color: white;
+    color: black;
+    border-radius: 30px 30px;
+ 
+}
+
+img{
+    margin: auto;
+    transform: translate(-0%, -91%);
+}
+
+
+img#tel{display: block;}
+img#imp{display: none;}
+img#tab{display: none;}
+img#pc{display: none;}
+img#tv{display: none;}
