@@ -1,0 +1,22 @@
+@charset 'UTF-8';
+
+@media screen and (min-width:768px) and (max-width:992px) {
+    
+/*tablet*/
+
+
+body{
+    background-image: url(../imagens/back-tablet.jpg);
+}
+
+
+
+
+img#tel{display: none;}
+img#imp{display: none;}
+img#tab{display: block;}
+img#pc{display: none;}
+img#tv{display: none;}
+
+}
+

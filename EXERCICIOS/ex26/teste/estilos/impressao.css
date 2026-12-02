@@ -1,0 +1,27 @@
+@charset 'UTF-8';
+
+/*Impressao*/
+
+
+
+    body{
+        background-image: url(../imagens/back-print.jpg);
+        font-family: 'Courier New', Courier, monospace;
+
+    }
+ 
+    h1{
+        width: 500px;
+        height: 230px;
+        font-size: 2em;
+    }
+
+
+
+img#tel{display: none;}
+img#imp{display: block;}
+img#tab{display: none;}
+img#pc{display: none;}
+img#tv{display: none;}
+
+

@@ -1,0 +1,26 @@
+@charset 'UTF-8';
+
+/*PC*/
+
+@media screen and (min-width:992px) and (max-width:1200px) {
+
+    body{
+        background-image: url(../imagens/back-pc.jpg);
+        font-family: Arial, Helvetica, sans-serif;
+    }
+ 
+    h1{
+        width: 500px;
+        height: 230px;
+    }
+
+
+
+img#tel{display: none;}
+img#imp{display: none;}
+img#tab{display: none;}
+img#pc{display: block;}
+img#tv{display: none;}
+
+
+}
